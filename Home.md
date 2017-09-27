@@ -1,2 +1,2 @@
 Welcome to the GitStudyFirst wiki!
-[[(GitStudyFirst/requirments.jpg)]]
+![](https://github.com/ruoyangsong/GitStudyFirst/blob/master/requirments.jpg)
